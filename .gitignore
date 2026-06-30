@@ -1,0 +1,20 @@
+# cloned upstream repos (setup.sh fetches them)
+vendor/
+
+# envs
+.venv/
+**/.venv/
+
+# weights / caches
+*.ckpt
+*.safetensors
+**/experiments/
+**/models/
+
+# outputs
+outputs/*
+!outputs/.gitkeep
+
+# python
+__pycache__/
+*.pyc
